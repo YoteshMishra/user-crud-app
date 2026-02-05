@@ -27,7 +27,7 @@ export default function Home() {
         <div className="col-lg-8 col-md-10">
           <div className="card shadow-sm mb-4">
             <div className="card-body">
-              <h4 className="mb-3 text-center">
+              <h4 className="mb-3 fw-semibold border-bottom pb-2">
                 {selectedUser ? "Edit User" : "Add User"}
               </h4>
 
@@ -41,7 +41,7 @@ export default function Home() {
 
           <div className="card shadow-sm">
             <div className="card-body">
-              <h4 className="mb-3 text-center">User List</h4>
+              <h4 className="mb-3" fw-semibold border-bottom pb-2>User List</h4>
 
               <UserList
                 users={users}
