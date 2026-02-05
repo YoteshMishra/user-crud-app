@@ -59,6 +59,12 @@ npm install
 
 npm run dev
 
+
+### To Run JSON Server:
+
+npx json-server --watch db.json --port 3001
+
+
 The application will run on:
 
 http://localhost:3001
