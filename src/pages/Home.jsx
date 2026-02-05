@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { getUsers, deleteUser } from "../api/userApi";
 import UserForm from "../components/UserForm";
 import UserList from "../components/UserList";
@@ -18,7 +18,7 @@ export default function Home() {
 
   const handleDelete = async (id) => {
     await deleteUser(id);
-    loadUsers();
+    setUsers((prev) => prev.filter((user) => user.id !== id)); // ⚡ instant update
   };
 
   return (
